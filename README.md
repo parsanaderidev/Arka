@@ -1,29 +1,44 @@
 # Arka
 
-Arka is a zero-setup visual development environment for **React & Next.js**, designed to help developers visually compose UI while generating **clean, production-ready TypeScript code** behind the scenes.
+> Visual Infrastructure for Teams.
 
-## Why Join Us?
+A marketing landing page and authentication UI for an open-source visual component builder. Built with **Next.js 16**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. Promotes a zero-install, visual builder for Next.js / React that generates clean TypeScript code — with bento-grid features, split-screen auth pages, and a dark modern design.
 
-Arka is more than just a tool—it's a project built with collaboration in mind. Whether you're into **frontend development**, **Next.js optimizations**, **Tailwind design**, or **SEO improvements**, there's a place for you here. Contribute to a live project, experiment, and see your code make an impact.
+## Tech Stack
 
-### Key Features
-- **Zero-Setup Workspace**: Build visually, export optimized JSX/TSX instantly.
-- **Intelligent Code Generation**: Minimal re-renders, modern best practices.
-- **Next.js Native**: Full support for App Router & Server Components.
-- **SEO Optimizer**: Semantic HTML, meta tags, image alt text suggestions.
-- **One-Click Export**: Keep full ownership of your source code.
+| | |
+|---|---|
+| **Framework** | Next.js 16 (App Router) |
+| **Language** | TypeScript 5 (strict) |
+| **UI** | React 19 |
+| **Styling** | Tailwind CSS v4 |
+| **Animation** | Framer Motion |
+| **Icons** | Lucide, React Icons |
 
-### How to Contribute
-1. **Fork** the repo.
-2. Create a new branch: `git checkout -b feature/your-feature`.
-3. Make your changes.
-4. Submit a **Pull Request** and describe your improvement.
+## Routes
 
-Check [Issues](#) for tasks labeled **good first issue** or **help wanted**.
+| Route | Description |
+|---|---|
+| `/` | Home — hero, features bento grid, FAQ, footer |
+| `/about` | About the project + contact form |
+| `/workflow` | Visual workflow canvas (placeholder) |
+| `/auth/login` | Login with social auth placeholders |
+| `/auth/register` | Registration form |
+| `/privacy` | Privacy policy |
+| `/terms` | Terms of service |
 
-### Project Goals
-- Enable **developers to skip boilerplate** and focus on building unique UIs.
-- Build a **collaborative, open environment** where contributors can learn, experiment, and share knowledge.
-- Maintain **clean, production-ready code** while pushing the boundaries of visual development.
+## Getting Started
 
-We’re excited to see what you can add to Arka. 🚀 Join us, contribute, and make a real impact!
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Build
+
+```bash
+npm run build
+npm start
+```
